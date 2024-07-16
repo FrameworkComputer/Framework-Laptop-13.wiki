@@ -4,4 +4,6 @@ This is a place for community members to share the Thunderbolt/USB-C docks they 
 
 We have provided this template we would like you to use to help the Framework community better understand where Thunderbolt/USB-C docks lands.
 
-Please use the template provided here in this Github repo.
+Please use [the template provided](https://github.com/FrameworkComputer/Framework-Laptop-13/wiki/Template-%E2%80%90-Thunderbolt-USB%E2%80%90C-docks-Compatibility-with-Linux-Framework-Laptop-13) here in this Github repo.
+
+Issue a pull request to upload your completed template as a .md or markdown file to [this repo here.](https://github.com/FrameworkComputer/Thunderbolt-USB-C-docks-Compatibility-Repo/tree/main)
